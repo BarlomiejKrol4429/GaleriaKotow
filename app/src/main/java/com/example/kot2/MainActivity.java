@@ -103,5 +103,18 @@ public class MainActivity extends AppCompatActivity {
                     }
                 }
         );
+        switch1.setOnCheckedChangeListener(
+                new CompoundButton.OnCheckedChangeListener() {
+                    @Override
+                    public void onCheckedChanged(@NonNull CompoundButton compoundButton, boolean b) {
+                        if(compoundButton.isChecked()){
+                            linearLayout.setBackgroundColor(Color.parseColor("#1565c0"));
+                        }
+                        else{
+                            linearLayout.setBackgroundColor(Color.parseColor("#00796B"));
+                        }
+                    }
+                }
+        );
     }
 }
