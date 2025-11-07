@@ -79,5 +79,29 @@ public class MainActivity extends AppCompatActivity {
                     }
                 }
         );
+        set_kot.addTextChangedListener(
+                new TextWatcher() {
+                    @Override
+                    public void afterTextChanged(Editable editable) {
+
+                    }
+
+                    @Override
+                    public void beforeTextChanged(CharSequence charSequence, int i, int i1, int i2) {
+
+                    }
+
+                    @Override
+                    public void onTextChanged(CharSequence charSequence, int i, int i1, int i2) {
+                        if(!charSequence.toString().isEmpty()){
+                            int kotnr = Integer.parseInt(charSequence.toString());
+                            if(kotnr > -1 && kotnr < lista.size()){
+
+                                image_view.setImageResource(lista.get(kotnr));
+                            }
+                        }
+                    }
+                }
+        );
     }
 }
