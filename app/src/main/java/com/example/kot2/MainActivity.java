@@ -54,5 +54,30 @@ public class MainActivity extends AppCompatActivity {
         lista.add(R.drawable.kot2);
         lista.add(R.drawable.kot3);
         lista.add(R.drawable.kot4);
+
+        button_prev.setOnClickListener(
+                new View.OnClickListener() {
+                    @Override
+                    public void onClick(View view) {
+                        kot --;
+                        if(kot == -1){
+                            kot = lista.size()-1;
+                        }
+                        image_view.setImageResource(lista.get(kot));
+                    }
+                }
+        );
+        button_next.setOnClickListener(
+                new View.OnClickListener() {
+                    @Override
+                    public void onClick(View view) {
+                        kot ++;
+                        if(kot > lista.size()-1){
+                            kot = 0;
+                        }
+                        image_view.setImageResource(lista.get(kot));
+                    }
+                }
+        );
     }
 }
