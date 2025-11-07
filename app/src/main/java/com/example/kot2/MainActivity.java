@@ -43,6 +43,16 @@ public class MainActivity extends AppCompatActivity {
             return insets;
         });
 
-
+        button_prev = findViewById(R.id.button_prev);
+        button_next = findViewById(R.id.button_next);
+        image_view = findViewById(R.id.image_view);
+        lista = new ArrayList<>();
+        set_kot = findViewById(R.id.set_kot);
+        switch1 = findViewById(R.id.switch1);
+        linearLayout = findViewById(R.id.main);
+        lista.add(R.drawable.kot1);
+        lista.add(R.drawable.kot2);
+        lista.add(R.drawable.kot3);
+        lista.add(R.drawable.kot4);
     }
 }
